@@ -41,6 +41,7 @@ function createWindow() {
         minWidth: 900,
         minHeight: 650,
         title: 'Alfajar Travel Invoice Generator',
+        icon: path.join(__dirname, 'alfajar-icon.ico'),
         webPreferences: {
             preload: path.join(__dirname, 'preload.js'),
             contextIsolation: true,
