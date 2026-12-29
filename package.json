@@ -1,6 +1,6 @@
 {
   "name": "alfajar-travel-invoice-generator",
-  "version": "1.0.63",
+  "version": "1.0.64",
   "description": "Offline desktop invoice generator for Alfajar Travel UK",
   "main": "main.js",
   "scripts": {
@@ -28,7 +28,7 @@
       "preload.js",
       "index.html",
       "alfajar-logo.png",
-      "alfajar-icon.ico"
+      "alfajar-icon-build.ico"
     ],
     "publish": [
       {
@@ -40,16 +40,17 @@
     ],
     "win": {
       "target": "nsis",
-      "icon": "alfajar-icon.ico"
+      "icon": "alfajar-icon-build.ico"
     },
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "installerIcon": "alfajar-icon.ico",
-      "uninstallerIcon": "alfajar-icon.ico",
-      "installerHeaderIcon": "alfajar-icon.ico"
+      "installerIcon": "alfajar-icon-build.ico",
+      "uninstallerIcon": "alfajar-icon-build.ico",
+      "installerHeaderIcon": "alfajar-icon-build.ico"
     }
-  }
+  },
+  "author": "Daniyal Siddique"
 }
